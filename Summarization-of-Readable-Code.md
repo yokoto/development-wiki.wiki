@@ -33,5 +33,5 @@
   - 多くの情報を詰め込めるフォーマット規約
   HTMLタグのidやclassなどの属性には、アンダースコアやハイフンも妥当な文字として使うことができる。  
   idの区切り文字：アンダースコア, class：ハイフン  
-  `<div id="middle_column", class="main-content">...
+  `<div id="middle_column", class="main-content">... `
   
